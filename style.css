@@ -222,7 +222,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent)}
  .step p,.svc .ds{grid-column:2}
  .svc svg{display:none}
  .bar,footer .frow{flex-direction:column;align-items:flex-start;gap:16px}
- .foot-word{font-size:13.5vw}
+ .foot-word{font-size:11vw}
  .jump{padding-bottom:34px;gap:clamp(8px,3vw,24px);flex-wrap:wrap}
  .jump a{font-size:clamp(13px,4vw,15px);white-space:nowrap}
  .cats{top:60px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
@@ -241,6 +241,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent)}
  html{scroll-behavior:auto}
  .rv:not(.in),.rv:not(.in) .grid article:nth-child(2n){transform:none}
 }
+footer{overflow:hidden}
 .defs{position:absolute;width:0;height:0;overflow:hidden}
 
 /* Samples page: whole-house schemes */
