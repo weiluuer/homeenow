@@ -98,7 +98,7 @@ const gsec=([id,name,items])=>`<section class="wrap" id="${id}"><div class="bar"
 const rows=()=>services.map((s,i)=>`<details id="${s.toLowerCase()}"><summary><small>0${i+1}</small>${s}</summary><p>${descriptions[i]}</p></details>`).join('')
 const heading=(note,title,copy)=>`<div class="intro"><small class="over">${note}</small><h1>${title}</h1><p>${copy}</p></div>`
 function home(){
- return `<section class="statement"><small class="over">Homee Renovation</small><h1>Design-build. One team. <span class="dim">From sketch to keys.</span></h1></section>
+ return `<section class="statement"><small class="over">Homee Renovation</small><h1>Design-build. <span class="nw">One team.</span> <span class="dim">From sketch to keys.</span></h1></section>
  <section class="feature"><a class="flink" href="projects.html" aria-label="View projects"><div class="view"><img src="images/hero-elevation.jpg" alt="Front elevation of a cream stucco house with a dark standing-seam metal roof and wood doors"><span class="tag">Rendering</span></div></a></section>
  <section class="wrap"><div class="bar"><h2>Featured projects</h2>${link(1,'View all projects '+arrow,'more')}</div>${featured()}</section>
  <section class="wrap"><small class="over">About the studio</small><p class="bigline">Spaces for everyday life.</p><div class="cols"><p>Complete architectural services and green building design by licensed professionals — architectural, structural and interior design, using non-toxic or recycled materials wherever the project allows.</p><p>We aim to build beautiful, progressive homes that keep you comfortable while protecting the environment. Communication is the key to our work — we stay with you at every step, until your vision comes to fruition.</p></div></section>
