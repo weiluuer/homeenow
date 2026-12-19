@@ -267,3 +267,50 @@ footer{overflow:hidden}
  .sample .elev .slot{aspect-ratio:1.4}
 }
 
+
+/* Phones: photos lead, text steps back */
+@media(max-width:760px){
+ body{font-size:15px}
+ p{line-height:1.6}
+ h1{font-size:clamp(30px,8.4vw,40px)}
+ h2{font-size:clamp(25px,6.8vw,32px)}
+ h3,summary{font-size:clamp(19px,5.2vw,23px)}
+ .over{margin-bottom:16px;font-size:11.5px}
+ .over:before{width:28px}
+ .statement{padding:30px var(--pad) 22px}
+ .statement h1{font-size:8.6vw;line-height:1.06}
+ .feature .view{aspect-ratio:.92}
+ .wrap,.intro,.concept{padding-block:38px}
+ .bar{margin-bottom:18px}
+ .bar h2{font-size:clamp(24px,6.6vw,30px)}
+ .more,.jump a{font-size:14px}
+ .grid,.split{gap:30px}
+ .wrap .slot,.gallery .slot{margin-inline:calc(var(--pad)*-1);aspect-ratio:1.12}
+ article h3{margin:12px 0 2px;font-size:18px}
+ article p{font-size:12px}
+ .bigline{font-size:clamp(24px,6.6vw,30px);margin-bottom:16px}
+ .cols{gap:12px}
+ .cols p{font-size:14.5px}
+ .step,.svc{padding:18px 0}
+ .svc .nm{font-size:clamp(21px,5.6vw,25px)}
+ .svc .ds,.step p{font-size:14px;line-height:1.55}
+ summary{padding:20px 0;gap:16px}
+ summary:after{font-size:24px}
+ details p{font-size:14.5px;margin-bottom:24px}
+ .cta{padding:56px var(--pad) 52px}
+ .cta h2{font-size:clamp(32px,9vw,42px);margin-bottom:28px}
+ .button{min-height:50px;padding:0 26px;font-size:14.5px}
+ .intro{padding-bottom:22px}
+ .intro p,.contact p{margin-top:14px;font-size:15px}
+ .adu-p{font-size:14.5px;margin:10px 0 16px}
+ .concept .slot,.sample .elev .slot{margin-inline:calc(var(--pad)*-1);aspect-ratio:1.05}
+ .concept-head{margin-bottom:18px}
+ .concept-head .note,.plan-note{font-size:13px}
+ .floor-name{font-size:19px;margin-bottom:14px}
+ .rooms li{font-size:13.5px;padding:8px 0}
+ .floors button{font-size:14px;padding:0 16px}
+ form h2{font-size:28px}
+ label{margin:18px 0;font-size:14px}
+ input,select,textarea{font-size:16px;padding:10px 0}
+ footer{padding:40px var(--pad) 30px}
+}
