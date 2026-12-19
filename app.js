@@ -7,7 +7,7 @@ const images=[
   {
     "title": "Pale wood kitchen",
     "alt": "Pale wood kitchen with a long island, two stools and full-height glazing.",
-    "kind": "Type unverified",
+    "kind": "Photograph",
     "src": "images/pale-wood-kitchen.jpg"
   },
   {
