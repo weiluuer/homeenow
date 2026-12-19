@@ -279,7 +279,7 @@ footer{overflow:hidden}
  .over:before{width:28px}
  .statement{padding:30px var(--pad) 22px}
  .statement h1{font-size:8.6vw;line-height:1.06}
- .feature .view{aspect-ratio:.92}
+ .feature .view{aspect-ratio:1.08}
  .wrap,.intro,.concept{padding-block:38px}
  .bar{margin-bottom:18px}
  .bar h2{font-size:clamp(24px,6.6vw,30px)}
